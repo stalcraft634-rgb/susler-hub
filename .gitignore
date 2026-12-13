@@ -1,0 +1,10 @@
+dist/
+build/
+__pycache__/
+*.py[cod]
+*.spec
+*.mp4
+*.mp3
+output_installer/
+apps/
+*.exe

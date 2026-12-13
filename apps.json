@@ -1,0 +1,50 @@
+{
+  "creators": {
+    "title": "Creators",
+    "items": [
+      {
+        "name": "Жмыхнутый",
+        "avatar": "creators/жмыхнутый.png"
+      },
+      {
+        "name": "Maska",
+        "avatar": "creators/maska.png"
+      }
+    ]
+  },
+  "apps": [
+    {
+      "id": "#01",
+      "name": "Gift Calculator",
+      "description": "Калькулятор подарков и живой фон",
+      "category": "Calculators",
+      "icon": "icon.ico",
+      "exe": "apps/GiftCalculator/GiftCalculator.exe",
+      "args": [],
+      "locked": false,
+      "coming_soon": false
+    },
+    {
+      "id": "#02",
+      "name": "coming soon....",
+      "description": "coming soon....",
+      "category": "General",
+      "icon": "",
+      "exe": "",
+      "args": [],
+      "locked": true,
+      "coming_soon": true
+    },
+    {
+      "id": "#03",
+      "name": "coming soon....",
+      "description": "coming soon....",
+      "category": "General",
+      "icon": "",
+      "exe": "",
+      "args": [],
+      "locked": true,
+      "coming_soon": true
+    }
+  ]
+}
